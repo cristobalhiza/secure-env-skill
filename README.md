@@ -4,6 +4,8 @@
 
 Keeps `.env` values (API keys, tokens, passwords, webhook URLs) out of a coding agent's context, without slowing down its normal work. Ready for Claude Code; for other agents, see [Other agents](#other-agents).
 
+![secure-env in action: (1) the hook blocks a command that would read .env; (2) the agent reruns it through the run-secure.sh wrapper](docs/in-action-en.png)
+
 ## Installation (2 minutes)
 
 Paste this to Claude Code from your project root:
@@ -162,6 +164,8 @@ secure-env/
 [English](#secure-env) · **Español**
 
 Evita que los valores de `.env` (API keys, tokens, contraseñas, URLs de webhooks) terminen en el contexto de un agente de código, sin frenar su trabajo normal. Viene listo para Claude Code; para otros agentes, ver [Otros agentes](#otros-agentes).
+
+![secure-env en acción: (1) el hook bloquea un comando que leería el .env; (2) el agente lo vuelve a correr con el envoltorio run-secure.sh](docs/in-action-es.png)
 
 Los mensajes de la skill (bloqueos, avisos, salida de los scripts) están en inglés. Los bloqueos los lee el agente, que te los explica en tu idioma.
 
